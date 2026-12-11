@@ -3,7 +3,7 @@
 Small, practical projects for gaming mice, keyboards and controllers, with a focus on Thunderobot and Machenike products.
 Maintained by [Jiajian (Felix) Ji](https://portfolio.sunsetboulevard.ca/).
 
-Browse [Peripheral Index](https://thunderobot-machenike.pages.dev/), my independent Thunderobot and Machenike product reference.
+Browse [Product Index](https://thunderobot-machenike.pages.dev/), my independent Thunderobot and Machenike product reference.
 
 > **Unofficial.** This is a personal project. It is not an official Thunderobot or Machenike release, and nothing here is endorsed or supported by either brand.
 
